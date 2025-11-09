@@ -1,0 +1,14 @@
+# Blender 4.5.2 LTS MTL File: 'Boxing Ring.blend'
+# www.blender.org
+
+newmtl Boxing_Ring
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../../../Downloads/boxing-ring/textures/texture_4K_Color.png
+map_Ns ../../../../../../../Downloads/boxing-ring/textures/texture_4K_Roughness.png
+map_refl ../../../../../../../Downloads/boxing-ring/textures/texture_4K_Metallic.png
+map_Bump -bm 1.000000 ../../../../../../../Downloads/boxing-ring/textures/texture_4K_NormalGL.png

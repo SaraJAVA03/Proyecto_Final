@@ -1,0 +1,32 @@
+# Blender 4.2.15 LTS MTL File: 'NPCs.blend'
+# www.blender.org
+
+newmtl MarvinBody.001
+Ns 94.117653
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd ../Textures/marvin_default.png
+
+newmtl MarvinEyes.001
+Ns 94.117653
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd ../Textures/TexturesLooneyTunes/marvin_eye.png
+
+newmtl MarvinHead.001
+Ns 94.117653
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd ../Textures/marvin_default_head.png

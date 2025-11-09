@@ -1,0 +1,32 @@
+# Blender 3.6.23 MTL File: 'None'
+# www.blender.org
+
+newmtl MAT_Bangboo_Eous001_Body
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 3
+map_Kd D:/ZZZ-Assets-main/ZZZ-Assets-main/Assets/Bangboo/Bangboo_Eous001_Model/Bangboo_Eous001_Body_D.png
+map_d D:/ZZZ-Assets-main/ZZZ-Assets-main/Assets/Bangboo/Bangboo_Eous001_Model/Bangboo_Eous001_Body_D.png
+
+newmtl MAT_Bangboo_Eous001_Eye
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 3
+map_Kd D:/ZZZ-Assets-main/ZZZ-Assets-main/Assets/Bangboo/Bangboo_Eous001_Model/Bangboo_Eous001_Eye_D.png
+map_d D:/ZZZ-Assets-main/ZZZ-Assets-main/Assets/Bangboo/Bangboo_Eous001_Model/Bangboo_Eous001_Eye_D.png
+
+newmtl MAT_Bangboo_Eous001_Weapon_02
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 3
+map_Kd D:/ZZZ-Assets-main/ZZZ-Assets-main/Assets/Bangboo/Bangboo_Eous001_Model/Bangboo_Eous001_Weapon_02_D.png
+map_d D:/ZZZ-Assets-main/ZZZ-Assets-main/Assets/Bangboo/Bangboo_Eous001_Model/Bangboo_Eous001_Weapon_02_D.png

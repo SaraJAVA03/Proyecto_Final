@@ -1,0 +1,43 @@
+# Blender 3.6.23 MTL File: 'ellen.blend'
+# www.blender.org
+
+newmtl 7_0000-Body_0_0_0
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../ellen-joe-zzz/textures/IMG_7045.tga.png
+
+newmtl 7_0001-Body_0_0_0
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../ellen-joe-zzz/textures/IMG_7046.tga.png
+
+newmtl 7_0002-Body_0_0_0
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../ellen-joe-zzz/textures/IMG_7047.tga.png
+
+newmtl PROP_Ellen_Joe.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.281250 0.281250 0.281250
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd ../../../../../../../PROP_Ellen_Joe.png
+map_d ../../../../../../../PROP_Ellen_Joe.png
+map_Bump -bm 1.000000 ../../../../../../../normal.png

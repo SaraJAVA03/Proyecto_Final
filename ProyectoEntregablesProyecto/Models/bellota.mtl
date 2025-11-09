@@ -1,0 +1,32 @@
+# Blender 4.5.2 LTS MTL File: 'PER_CSP.blend'
+# www.blender.org
+
+newmtl body.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ../../../../../../../Downloads/buttercup (1)/textures/DOLPHIN.EXE_0x05A15DB9.png
+
+newmtl eye.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ../../../../../../../Downloads/buttercup (1)/textures/DOLPHIN.EXE_0x54142691.png
+
+newmtl mouth.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ../../../../../../../Downloads/buttercup (1)/textures/bocaa_bb.png

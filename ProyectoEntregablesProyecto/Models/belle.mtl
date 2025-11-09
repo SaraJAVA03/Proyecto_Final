@@ -1,0 +1,90 @@
+# Blender 3.6.23 MTL File: 'belle.blend'
+# www.blender.org
+
+newmtl outfit.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.281250 0.281250 0.281250
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd ../../../../outfit.png
+map_d ../../../../outfit.png
+map_Bump -bm 1.000000 ../../../../normal.png
+
+newmtl outfit_2.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.281250 0.281250 0.281250
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd ../../../../outfit_2.png
+map_d ../../../../outfit_2.png
+map_Bump -bm 1.000000 ../../../../normal.png
+
+newmtl outfit_2_hair.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.234375 0.234375 0.234375
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd ../../../../outfit_2.png
+map_d ../../../../outfit_2.png
+map_Bump -bm 1.000000 ../../../../normal.png
+
+newmtl outfit_2_metal.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.015625 0.015625 0.015625
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd ../../../../outfit_2.png
+map_d ../../../../outfit_2.png
+map_Bump -bm 1.000000 ../../../../map.png
+
+newmtl outfit_metal.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.015625 0.015625 0.015625
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd ../../../../outfit.png
+map_d ../../../../outfit.png
+map_Bump -bm 1.000000 ../../../../map.png
+
+newmtl outfit_skin.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.375000 0.375000 0.375000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd ../../../../outfit.png
+map_d ../../../../outfit.png
+map_Bump -bm 1.000000 ../../../../normal.png
+
+newmtl skin_face.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.375000 0.375000 0.375000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd ../../../../skin_face.png
+map_d ../../../../skin_face.png
+map_Bump -bm 1.000000 ../../../../normal.png
+
+newmtl skin_legs.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.375000 0.375000 0.375000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd ../../../../skin_legs.png
+map_d ../../../../skin_legs.png
+map_Bump -bm 1.000000 ../../../../normal.png

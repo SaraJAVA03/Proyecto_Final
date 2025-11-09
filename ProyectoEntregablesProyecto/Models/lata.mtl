@@ -1,0 +1,14 @@
+# Blender 4.5.2 LTS MTL File: '4216_autosave.blend'
+# www.blender.org
+
+newmtl Material.007
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ../../../../../../../Downloads/cola-can/textures/Base_Color_Map.png
+map_Ns ../../../../../../../Downloads/cola-can/textures/Roughness_Map.png
+map_refl ../../../../../../../Downloads/cola-can/textures/Metallic_Map.png
+map_Bump -bm 1.000000 ../../../../../../../Downloads/cola-can/textures/Normal_Map.png

@@ -1,0 +1,22 @@
+# Blender 3.6.23 MTL File: 'tenotch_2.blend'
+# www.blender.org
+
+newmtl White_13.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd ../../Downloads/tenochtitlan/source/ciudad_completa_corregido/coacalco.jpg
+
+newmtl lambert28SG.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.502886 0.039546 0.070360
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1

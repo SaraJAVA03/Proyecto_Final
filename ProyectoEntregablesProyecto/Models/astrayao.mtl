@@ -1,0 +1,62 @@
+# Blender 3.6.23 MTL File: 'PER_CSP.blend'
+# www.blender.org
+
+newmtl 5_0000-Body_0_0_0
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../../../Documents/Modelos Proyecto Final/zzz-astra-yao-default/textures/face.png
+
+newmtl 5_0001-Body_0_0_0
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../../../Documents/Modelos Proyecto Final/zzz-astra-yao-default/textures/body.png
+
+newmtl 7_0002-Body_0_0_0
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../../../Documents/opengl models/astrayao/hair2.png
+
+newmtl 7_0003-Body_0_0_0
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../../../Documents/Modelos Proyecto Final/zzz-astra-yao-default/textures/skin.png
+
+newmtl Material
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../Documents/Modelos Proyecto Final/zzz-astra-yao-default/textures/skin2.png
+
+newmtl Material.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../Documents/Modelos Proyecto Final/zzz-astra-yao-default/textures/glasses.png

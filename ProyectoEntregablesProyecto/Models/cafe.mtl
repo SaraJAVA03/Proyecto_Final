@@ -1,0 +1,202 @@
+# Blender 3.6.23 MTL File: 'cafe1.blend'
+# www.blender.org
+
+newmtl Material
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/texturapared.tga
+
+newmtl Potted_plants
+Ns 319.999939
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd ../../../../../../../Potted_plants_Potted_plants_AlbedoTransparency.png
+
+newmtl Potted_plants.001
+Ns 319.999939
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd ../../../../../../../Potted_plants_Potted_plants_AlbedoTransparency.png
+
+newmtl Potted_plants.002
+Ns 319.999939
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd ../../../../../../../Potted_plants_Potted_plants_AlbedoTransparency.png
+
+newmtl acero
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/acero_columna.tga
+
+newmtl acero_2
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/acero_columna.tga
+
+newmtl acero_colum
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/acero.tga
+
+newmtl cartel
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/letrero_cir.tga
+
+newmtl cristal_coff
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/cristal.tga
+
+newmtl cristal_puerta
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/cristal_puerta.tga
+
+newmtl letrero0
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/letrero_izq.tga
+
+newmtl letrero1
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/l_back1.tga
+
+newmtl letrero2
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/l_back2.tga
+
+newmtl letrero3
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/l_back3.tga
+
+newmtl letrero_coffe
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/letrero_coffe.tga
+map_d ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/letrero_coffe.tga
+
+newmtl madera_piso
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/puerta_madera.tga
+
+newmtl marquesina
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/marquesinas.tga
+
+newmtl pared_vertical
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/pared_vertical.tga
+
+newmtl puerta_tex
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/puerta_madera.tga
+
+newmtl textura_pared
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd ../../../../../Pictures/zzz proyect/texturas_optimizadas_proyecto/texturapared.tga

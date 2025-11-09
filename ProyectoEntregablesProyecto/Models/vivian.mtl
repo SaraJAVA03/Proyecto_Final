@@ -1,0 +1,52 @@
+# Blender 3.6.23 MTL File: 'vivian.blend'
+# www.blender.org
+
+newmtl MAT_Vivian_Body_1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd ../../../../zzz-vivian (2)/textures/Vivian_Body_1_D.png
+
+newmtl MAT_Vivian_Body_2
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd ../../../../zzz-vivian (2)/textures/Vivian_Body_2_D.png
+
+newmtl MAT_Vivian_Face
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd ../../../../zzz-vivian (2)/textures/Vivian_Face_D.png
+
+newmtl MAT_Vivian_Gem
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd ../../../../zzz-vivian (2)/textures/Vivian_Body_2_D.png
+
+newmtl MAT_Vivian_Weapon
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd ../../../../zzz-vivian (2)/textures/Vivian_Weapon_D.png
